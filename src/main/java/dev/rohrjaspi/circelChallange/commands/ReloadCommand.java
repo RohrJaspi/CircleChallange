@@ -1,7 +1,7 @@
 package dev.rohrjaspi.circelChallange.commands;
 
 import com.mojang.brigadier.tree.LiteralCommandNode;
-import dev.rohrjaspi.circelChallange.CircelChallange;
+import dev.rohrjaspi.circelChallange.CircleChallange;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
 
@@ -11,7 +11,7 @@ public class ReloadCommand {
         return Commands.literal("reload")
                 .requires(ctx -> ctx.getSender().hasPermission("circleChallange.reload"))
                 .executes(ctx -> {
-                    var manager = CircelChallange.getCircleManager();
+                    var manager = CircleChallange.getCircleManager();
 
                     if (manager == null) {
                         ctx.getSource().getSender().sendPlainMessage("§cCircleManager ist noch nicht initialisiert.");

@@ -2,7 +2,7 @@ package dev.rohrjaspi.circelChallange.commands;
 
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.tree.LiteralCommandNode;
-import dev.rohrjaspi.circelChallange.CircelChallange;
+import dev.rohrjaspi.circelChallange.CircleChallange;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
 import org.bukkit.Location;
@@ -25,7 +25,7 @@ public class CreateCommand {
                             var world = player.getWorld();
                             var center = player.getLocation();
 
-                            var manager = CircelChallange.getCircleManager();
+                            var manager = CircleChallange.getCircleManager();
                             manager.getCreator().clear();
                             manager.init(world, center, radius);
                             manager.createInitialCircle();

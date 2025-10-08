@@ -1,6 +1,6 @@
 package dev.rohrjaspi.circelChallange.api;
 
-import dev.rohrjaspi.circelChallange.CircelChallange;
+import dev.rohrjaspi.circelChallange.CircleChallange;
 import lombok.Getter;
 import org.bukkit.Location;
 import org.bukkit.Material;
@@ -17,9 +17,9 @@ public class CircleCreator {
     private final Set<Location> allDrawnBorders = new HashSet<>();
 
     public void createCircle(int radius, World world, Location center) {
-        Set<Location> border = CircelChallange.getCircleCalculation().calculateCircle(radius, center, world);
+        Set<Location> border = CircleChallange.getCircleCalculation().calculateCircle(radius, center, world);
         for (Location loc : border) {
-            if (!CircelChallange.getCircleManager().isIgnoredRedWool(loc)) {
+            if (!CircleChallange.getCircleManager().isIgnoredRedWool(loc)) {
                 loc.getBlock().setType(Material.RED_WOOL);
                 allDrawnBorders.add(loc.toBlockLocation());
             }
@@ -29,7 +29,7 @@ public class CircleCreator {
     }
 
     public void fillInitialArea(int radius, World world, Location center) {
-        Set<Location> fill = CircelChallange.getCircleCalculation().calculateFilledCircle(radius, center, world);
+        Set<Location> fill = CircleChallange.getCircleCalculation().calculateFilledCircle(radius, center, world);
         for (Location loc : fill) {
             loc.getBlock().setType(Material.WHITE_WOOL);
         }

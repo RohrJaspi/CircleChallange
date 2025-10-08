@@ -2,7 +2,7 @@ package dev.rohrjaspi.circelChallange.commands;
 
 import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.tree.LiteralCommandNode;
-import dev.rohrjaspi.circelChallange.CircelChallange;
+import dev.rohrjaspi.circelChallange.CircleChallange;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
 import net.kyori.adventure.text.Component;
@@ -24,7 +24,7 @@ public class BuildCommand {
                             boolean enable = mode.equals("on");
 
 
-                            CircelChallange.setBuildEnabled(enable);
+                            CircleChallange.setBuildEnabled(enable);
                             Component message = Component.text("Der Bau-Modus ist nun " + (enable ? "§aAN" : "§cAUS") + ".");
                             Bukkit.broadcast(message);
 

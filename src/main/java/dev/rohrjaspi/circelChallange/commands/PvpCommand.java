@@ -2,7 +2,7 @@ package dev.rohrjaspi.circelChallange.commands;
 
 import com.mojang.brigadier.arguments.BoolArgumentType;
 import com.mojang.brigadier.tree.LiteralCommandNode;
-import dev.rohrjaspi.circelChallange.CircelChallange;
+import dev.rohrjaspi.circelChallange.CircleChallange;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
 import net.kyori.adventure.text.Component;
@@ -17,7 +17,7 @@ public class PvpCommand {
                         .executes(ctx -> {
                             boolean enable = BoolArgumentType.getBool(ctx, "status");
 
-                            CircelChallange.setPvpEnabled(enable);
+                            CircleChallange.setPvpEnabled(enable);
 
                             String message = "§7PvP ist nun " + (enable ? "§aAKTIVIERT" : "§cDEAKTIVIERT") + ".\n"
                                     + "§7Spieler mit §ecircle.pvp.bypass §7dürfen trotzdem PvP.";

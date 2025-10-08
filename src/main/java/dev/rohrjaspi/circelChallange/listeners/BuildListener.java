@@ -1,7 +1,6 @@
 package dev.rohrjaspi.circelChallange.listeners;
 
-import dev.rohrjaspi.circelChallange.CircelChallange;
-import org.bukkit.Material;
+import dev.rohrjaspi.circelChallange.CircleChallange;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockBreakEvent;
@@ -14,7 +13,7 @@ public class BuildListener implements Listener {
 
         if (event.getPlayer().hasPermission("circelchallange.bypass")) { return; }
 
-        if (!CircelChallange.isBuildEnabled() && !event.getPlayer().isOp()) {
+        if (!CircleChallange.isBuildEnabled() && !event.getPlayer().isOp()) {
             event.setCancelled(true);
             event.getPlayer().sendMessage("§cBauen ist aktuell deaktiviert.");
         }
@@ -24,7 +23,7 @@ public class BuildListener implements Listener {
     public void onBreak(BlockBreakEvent event) {
         if (event.getPlayer().hasPermission("circelchallange.bypass")) return;
 
-        if (!CircelChallange.isBuildEnabled() && !event.getPlayer().isOp()) {
+        if (!CircleChallange.isBuildEnabled() && !event.getPlayer().isOp()) {
             event.setCancelled(true);
             event.getPlayer().sendMessage("§cBauen ist aktuell deaktiviert.");
         }
