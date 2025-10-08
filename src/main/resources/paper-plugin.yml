@@ -1,0 +1,5 @@
+name: CircelChallange
+version: '1.0'
+main: dev.rohrjaspi.circelChallange.CircelChallange
+bootstrapper: dev.rohrjaspi.circelChallange.CircelChallangeBootstrap
+api-version: '1.21'
