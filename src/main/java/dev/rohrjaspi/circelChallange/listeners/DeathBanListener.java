@@ -1,5 +1,6 @@
 package dev.rohrjaspi.circelChallange.listeners;
 
+import io.papermc.paper.ban.BanListType;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.BanList;
@@ -17,6 +18,6 @@ public class DeathBanListener implements Listener {
         var player = event.getEntity();
 
         player.kick(Component.text("Du hast den Kreis verlassen!", NamedTextColor.RED));
-        Bukkit.getBanList(BanList.Type.NAME).addBan(player.getName(), "Du hast den Kreis verlassen!", null, null);
+        Bukkit.getBanList(BanListType.PROFILE).addBan(player.getPlayerProfile(), "Du hast den Kreis verlassen!", (Date) null, null);
     }
 }
